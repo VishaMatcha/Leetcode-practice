@@ -506,6 +506,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/VishaMatcha/Leetcode-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/VishaMatcha/Leetcode-practice/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/VishaMatcha/Leetcode-practice/tree/master/2059-unique-length-3-palindromic-subsequences) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/VishaMatcha/Leetcode-practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2079-delete-duplicate-folders-in-system](https://github.com/VishaMatcha/Leetcode-practice/tree/master/2079-delete-duplicate-folders-in-system) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/VishaMatcha/Leetcode-practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/VishaMatcha/Leetcode-practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -853,6 +854,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1986-largest-color-value-in-a-directed-graph](https://github.com/VishaMatcha/Leetcode-practice/tree/master/1986-largest-color-value-in-a-directed-graph) |
 | [2028-the-earliest-and-latest-rounds-where-players-compete](https://github.com/VishaMatcha/Leetcode-practice/tree/master/2028-the-earliest-and-latest-rounds-where-players-compete) |
 | [2054-two-best-non-overlapping-events](https://github.com/VishaMatcha/Leetcode-practice/tree/master/2054-two-best-non-overlapping-events) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/VishaMatcha/Leetcode-practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2061-painting-a-grid-with-three-different-colors](https://github.com/VishaMatcha/Leetcode-practice/tree/master/2061-painting-a-grid-with-three-different-colors) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/VishaMatcha/Leetcode-practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/VishaMatcha/Leetcode-practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
